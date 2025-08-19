@@ -1,0 +1,957 @@
+[
+  {
+    "vehicleType": "Sedan",
+    "fuelType": "Petrol",
+    "condition": "Reconditioned",
+    "minCC": 0,
+    "maxCC": 1600,
+    "dutyRate": 132.36
+  },
+  {
+    "vehicleType": "Sedan",
+    "fuelType": "Petrol",
+    "condition": "Reconditioned",
+    "minCC": 1601,
+    "maxCC": 2000,
+    "dutyRate": 218.60
+  },
+  {
+    "vehicleType": "Sedan",
+    "fuelType": "Petrol",
+    "condition": "Reconditioned",
+    "minCC": 2001,
+    "maxCC": 3000,
+    "dutyRate": 453.80
+  },
+  {
+    "vehicleType": "Sedan",
+    "fuelType": "Petrol",
+    "condition": "Reconditioned",
+    "minCC": 3001,
+    "maxCC": 4000,
+    "dutyRate": 845.80
+  },
+  {
+    "vehicleType": "Sedan",
+    "fuelType": "Petrol",
+    "condition": "Reconditioned",
+    "minCC": 4001,
+    "maxCC": 0,
+    "dutyRate": 845.80
+  },
+
+  {
+    "vehicleType": "Sedan",
+    "fuelType": "Diesel",
+    "condition": "Reconditioned",
+    "minCC": 0,
+    "maxCC": 1600,
+    "dutyRate": 132.36
+  },
+  {
+    "vehicleType": "Sedan",
+    "fuelType": "Diesel",
+    "condition": "Reconditioned",
+    "minCC": 1601,
+    "maxCC": 2000,
+    "dutyRate": 218.60
+  },
+  {
+    "vehicleType": "Sedan",
+    "fuelType": "Diesel",
+    "condition": "Reconditioned",
+    "minCC": 2001,
+    "maxCC": 3000,
+    "dutyRate": 453.80
+  },
+  {
+    "vehicleType": "Sedan",
+    "fuelType": "Diesel",
+    "condition": "Reconditioned",
+    "minCC": 3001,
+    "maxCC": 4000,
+    "dutyRate": 845.80
+  },
+  {
+    "vehicleType": "Sedan",
+    "fuelType": "Diesel",
+    "condition": "Reconditioned",
+    "minCC": 4001,
+    "maxCC": 0,
+    "dutyRate": 845.80
+  },
+  {
+    "vehicleType": "Sedan",
+    "fuelType": "Petrol Hybrid (Mild/Plugin)",
+    "condition": "Reconditioned",
+    "minCC": 0,
+    "maxCC": 1800,
+    "dutyRate": 93.16
+  },
+  {
+    "vehicleType": "Sedan",
+    "fuelType": "Petrol Hybrid (Mild/Plugin)",
+    "condition": "Reconditioned",
+    "minCC": 1801,
+    "maxCC": 2000,
+    "dutyRate": 132.36
+  },
+  {
+    "vehicleType": "Sedan",
+    "fuelType": "Petrol Hybrid (Mild/Plugin)",
+    "condition": "Reconditioned",
+    "minCC": 2001,
+    "maxCC": 2500,
+    "dutyRate": 155.88
+  },
+  {
+    "vehicleType": "Sedan",
+    "fuelType": "Petrol Hybrid (Mild/Plugin)",
+    "condition": "Reconditioned",
+    "minCC": 2501,
+    "maxCC": 3000,
+    "dutyRate": 218.60
+  },
+  {
+    "vehicleType": "Sedan",
+    "fuelType": "Petrol Hybrid (Mild/Plugin)",
+    "condition": "Reconditioned",
+    "minCC": 3001,
+    "maxCC": 4000,
+    "dutyRate": 301.00
+  },
+  {
+    "vehicleType": "Sedan",
+    "fuelType": "Petrol Hybrid (Mild/Plugin)",
+    "condition": "Reconditioned",
+    "minCC": 4001,
+    "maxCC": 0,
+    "dutyRate": 610.60
+  },
+  {
+    "vehicleType": "Sedan",
+    "fuelType": "Diesel Hybrid (Mild/Plugin)",
+    "condition": "Reconditioned",
+    "minCC": 0,
+    "maxCC": 1800,
+    "dutyRate": 93.16
+  },
+  {
+    "vehicleType": "Sedan",
+    "fuelType": "Diesel Hybrid (Mild/Plugin)",
+    "condition": "Reconditioned",
+    "minCC": 1801,
+    "maxCC": 2000,
+    "dutyRate": 132.36
+  },
+  {
+    "vehicleType": "Sedan",
+    "fuelType": "Diesel Hybrid (Mild/Plugin)",
+    "condition": "Reconditioned",
+    "minCC": 2001,
+    "maxCC": 2500,
+    "dutyRate": 155.88
+  },
+  {
+    "vehicleType": "Sedan",
+    "fuelType": "Diesel Hybrid (Mild/Plugin)",
+    "condition": "Reconditioned",
+    "minCC": 2501,
+    "maxCC": 3000,
+    "dutyRate": 218.60
+  },
+  {
+    "vehicleType": "Sedan",
+    "fuelType": "Diesel Hybrid (Mild/Plugin)",
+    "condition": "Reconditioned",
+    "minCC": 3001,
+    "maxCC": 4000,
+    "dutyRate": 301.00
+  },
+  {
+    "vehicleType": "Sedan",
+    "fuelType": "Diesel Hybrid (Mild/Plugin)",
+    "condition": "Reconditioned",
+    "minCC": 4001,
+    "maxCC": 0,
+    "dutyRate": 610.60
+  },
+  {
+    "vehicleType": "SUV",
+    "fuelType": "Petrol",
+    "condition": "Reconditioned",
+    "minCC": 0,
+    "maxCC": 1600,
+    "dutyRate": 132.36
+  },
+  {
+    "vehicleType": "SUV",
+    "fuelType": "Petrol",
+    "condition": "Reconditioned",
+    "minCC": 1601,
+    "maxCC": 2000,
+    "dutyRate": 218.60
+  },
+  {
+    "vehicleType": "SUV",
+    "fuelType": "Petrol",
+    "condition": "Reconditioned",
+    "minCC": 2001,
+    "maxCC": 3000,
+    "dutyRate": 453.80
+  },
+  {
+    "vehicleType": "SUV",
+    "fuelType": "Petrol",
+    "condition": "Reconditioned",
+    "minCC": 3001,
+    "maxCC": 4000,
+    "dutyRate": 845.80
+  },
+  {
+    "vehicleType": "SUV",
+    "fuelType": "Petrol",
+    "condition": "Reconditioned",
+    "minCC": 4001,
+    "maxCC": 0,
+    "dutyRate": 845.80
+  },
+  {
+    "vehicleType": "SUV",
+    "fuelType": "Diesel",
+    "condition": "Reconditioned",
+    "minCC": 0,
+    "maxCC": 1600,
+    "dutyRate": 132.36
+  },
+  {
+    "vehicleType": "SUV",
+    "fuelType": "Diesel",
+    "condition": "Reconditioned",
+    "minCC": 1601,
+    "maxCC": 2000,
+    "dutyRate": 218.60
+  },
+  {
+    "vehicleType": "SUV",
+    "fuelType": "Diesel",
+    "condition": "Reconditioned",
+    "minCC": 2001,
+    "maxCC": 3000,
+    "dutyRate": 453.80
+  },
+  {
+    "vehicleType": "SUV",
+    "fuelType": "Diesel",
+    "condition": "Reconditioned",
+    "minCC": 3001,
+    "maxCC": 4000,
+    "dutyRate": 845.80
+  },
+  {
+    "vehicleType": "SUV",
+    "fuelType": "Diesel",
+    "condition": "Reconditioned",
+    "minCC": 4001,
+    "maxCC": 0,
+    "dutyRate": 845.80
+  },
+  {
+    "vehicleType": "SUV",
+    "fuelType": "Petrol Hybrid (Mild/Plugin)",
+    "condition": "Reconditioned",
+    "minCC": 0,
+    "maxCC": 1800,
+    "dutyRate": 93.16
+  },
+  {
+    "vehicleType": "SUV",
+    "fuelType": "Petrol Hybrid (Mild/Plugin)",
+    "condition": "Reconditioned",
+    "minCC": 1801,
+    "maxCC": 2000,
+    "dutyRate": 132.36
+  },
+  {
+    "vehicleType": "SUV",
+    "fuelType": "Petrol Hybrid (Mild/Plugin)",
+    "condition": "Reconditioned",
+    "minCC": 2001,
+    "maxCC": 2500,
+    "dutyRate": 155.88
+  },
+  {
+    "vehicleType": "SUV",
+    "fuelType": "Petrol Hybrid (Mild/Plugin)",
+    "condition": "Reconditioned",
+    "minCC": 2501,
+    "maxCC": 3000,
+    "dutyRate": 218.60
+  },
+  {
+    "vehicleType": "SUV",
+    "fuelType": "Petrol Hybrid (Mild/Plugin)",
+    "condition": "Reconditioned",
+    "minCC": 3001,
+    "maxCC": 4000,
+    "dutyRate": 301.00
+  },
+    {
+    "vehicleType": "SUV",
+    "fuelType": "Petrol Hybrid (Mild/Plugin)",
+    "condition": "Reconditioned",
+    "minCC": 4001,
+    "maxCC": 0,
+    "dutyRate": 610.60
+  },
+  {
+    "vehicleType": "SUV",
+    "fuelType": "Diesel Hybrid (Mild/Plugin)",
+    "condition": "Reconditioned",
+    "minCC": 0,
+    "maxCC": 1800,
+    "dutyRate": 93.16
+  },
+  {
+    "vehicleType": "SUV",
+    "fuelType": "Diesel Hybrid (Mild/Plugin)",
+    "condition": "Reconditioned",
+    "minCC": 1801,
+    "maxCC": 2000,
+    "dutyRate": 132.36
+  },
+  {
+    "vehicleType": "SUV",
+    "fuelType": "Diesel Hybrid (Mild/Plugin)",
+    "condition": "Reconditioned",
+    "minCC": 2001,
+    "maxCC": 2500,
+    "dutyRate": 155.88
+  },
+  {
+    "vehicleType": "SUV",
+    "fuelType": "Diesel Hybrid (Mild/Plugin)",
+    "condition": "Reconditioned",
+    "minCC": 2501,
+    "maxCC": 3000,
+    "dutyRate": 218.60
+  },
+  {
+    "vehicleType": "SUV",
+    "fuelType": "Diesel Hybrid (Mild/Plugin)",
+    "condition": "Reconditioned",
+    "minCC": 3001,
+    "maxCC": 4000,
+    "dutyRate": 301.00
+  },
+  {
+    "vehicleType": "SUV",
+    "fuelType": "Diesel Hybrid (Mild/Plugin)",
+    "condition": "Reconditioned",
+    "minCC": 4001,
+    "maxCC": 0,
+    "dutyRate": 610.60
+  },
+  {
+    "vehicleType": "MPV",
+    "fuelType": "Petrol",
+    "condition": "Reconditioned",
+    "minCC": 0,
+    "maxCC": 1800,
+    "dutyRate": 93.16
+  },
+    {
+    "vehicleType": "MPV",
+    "fuelType": "Petrol",
+    "condition": "Reconditioned",
+    "minCC": 1801,
+    "maxCC": 2000,
+    "dutyRate": 132.36
+  },
+  {
+    "vehicleType": "MPV",
+    "fuelType": "Petrol",
+    "condition": "Reconditioned",
+    "minCC": 2001,
+    "maxCC": 3000,
+    "dutyRate": 453.80 
+  },
+  {
+    "vehicleType": "MPV",
+    "fuelType": "Petrol",
+    "condition": "Reconditioned",
+    "minCC": 3001,
+    "maxCC": 4000,
+    "dutyRate": 845.80
+  },
+  {
+    "vehicleType": "MPV",
+    "fuelType": "Petrol",
+    "condition": "Reconditioned",
+    "minCC": 4001,
+    "maxCC": 0,
+    "dutyRate": 845.80
+  },
+  {
+    "vehicleType": "MPV",
+    "fuelType": "Diesel",
+    "condition": "Reconditioned",
+    "minCC": 2001,
+    "maxCC": 3000,
+    "dutyRate": 453.80
+  },
+  {
+    "vehicleType": "MPV",
+    "fuelType": "Diesel",
+    "condition": "Reconditioned",
+    "minCC": 3001,
+    "maxCC": 4000,
+    "dutyRate": 845.80
+  },
+  {
+    "vehicleType": "MPV",
+    "fuelType": "Diesel",
+    "condition": "Reconditioned",
+    "minCC": 4001,
+    "maxCC": 0,
+    "dutyRate": 845.80
+  },
+  {
+    "vehicleType": "MPV",
+    "fuelType": " Petrol Hybrid (Mild/Plugin)",
+    "condition": "Reconditioned",
+    "minCC": 0,
+    "maxCC": 1800,
+    "dutyRate": 61.80
+  },
+  {
+    "vehicleType": "MPV",
+    "fuelType": " Petrol Hybrid (Mild/Plugin)",
+    "condition": "Reconditioned",
+    "minCC": 1801,
+    "maxCC": 2000,
+    "dutyRate": 108.84
+  },
+  {
+    "vehicleType": "MPV",
+    "fuelType": " Petrol Hybrid (Mild/Plugin)",
+    "condition": "Reconditioned",
+    "minCC": 2001,
+    "maxCC": 4000,
+    "dutyRate": 155.88
+  },
+  {
+    "vehicleType": "MPV",
+    "fuelType": " Petrol Hybrid (Mild/Plugin)",
+    "condition": "Reconditioned",
+    "minCC": 4001,
+    "maxCC": 0,
+    "dutyRate": 155.88
+  },
+  {
+    "vehicleType": "MPV",
+    "fuelType": "Diesel Hybrid (Mild/Plugin)",
+    "condition": "Reconditioned",
+    "minCC": 0,
+    "maxCC": 1800,
+    "dutyRate": 61.80
+  },
+  {
+    "vehicleType": "MPV",
+    "fuelType": "Diesel Hybrid (Mild/Plugin)",
+    "condition": "Reconditioned",
+    "minCC": 1801,
+    "maxCC": 2000,
+    "dutyRate": 108.84
+  },
+  {
+    "vehicleType": "MPV",
+    "fuelType": "Diesel Hybrid (Mild/Plugin)",
+    "condition": "Reconditioned",
+    "minCC": 2001,
+    "maxCC": 4000,
+    "dutyRate": 155.88
+  },
+  {
+    "vehicleType": "MPV",
+    "fuelType": "Diesel Hybrid (Mild/Plugin)",
+    "condition": "Reconditioned",
+    "minCC": 4001,
+    "maxCC": 0,
+    "dutyRate": 155.88
+  },
+  {
+    "vehicleType": "Sedan",
+    "fuelType": "Petrol",
+    "condition": "Brand New",
+    "minCC": 0,
+    "maxCC": 1600,
+    "dutyRate": 132.36
+  },
+  {
+    "vehicleType": "Sedan",
+    "fuelType": "Petrol",
+    "condition": "Brand New",
+    "minCC": 1601,
+    "maxCC": 2000,
+    "dutyRate": 218.60
+  },
+  {
+    "vehicleType": "Sedan",
+    "fuelType": "Petrol",
+    "condition": "Brand New",
+    "minCC": 2001,
+    "maxCC": 3000,
+    "dutyRate": 453.80
+  },
+  {
+    "vehicleType": "Sedan",
+    "fuelType": "Petrol",
+    "condition": "Brand New",
+    "minCC": 3001,
+    "maxCC": 4000,
+    "dutyRate": 835.80
+  },
+  {
+    "vehicleType": "Sedan",
+    "fuelType": "Petrol",
+    "condition": "Brand New",
+    "minCC": 4001,
+    "maxCC": 0,
+    "dutyRate": 835.80
+  },
+  {
+    "vehicleType": "Sedan",
+    "fuelType": "Diesel",
+    "condition": "Brand New",
+    "minCC": 0,
+    "maxCC": 1600,
+    "dutyRate": 132.36
+  },
+  {
+    "vehicleType": "Sedan",
+    "fuelType": "Diesel",
+    "condition": "Brand New",
+    "minCC": 1601,
+    "maxCC": 2000,
+    "dutyRate": 218.60
+  },
+  {
+    "vehicleType": "Sedan",
+    "fuelType": "Diesel",
+    "condition": "Brand New",
+    "minCC": 2001,
+    "maxCC": 3000,
+    "dutyRate": 453.80
+  },
+  {
+    "vehicleType": "Sedan",
+    "fuelType": "Diesel",
+    "condition": "Brand New",
+    "minCC": 3001,
+    "maxCC": 4000,
+    "dutyRate": 845.80
+  },
+  {
+    "vehicleType": "Sedan",
+    "fuelType": "Diesel",
+    "condition": "Brand New",
+    "minCC": 4001,
+    "maxCC": 0,
+    "dutyRate": 845.80
+  },
+  {
+    "vehicleType": "Sedan",
+    "fuelType": "Petrol Hybrid (Mild/Plugin)",
+    "condition": "Brand New",
+    "minCC": 0,
+    "maxCC": 1800,
+    "dutyRate": 93.16
+  },
+  {
+    "vehicleType": "Sedan",
+    "fuelType": "Petrol Hybrid (Mild/Plugin)",
+    "condition": "Brand New",
+    "minCC": 1801,
+    "maxCC": 2000,
+    "dutyRate": 132.36
+  },
+  {
+    "vehicleType": "Sedan",
+    "fuelType": "Petrol Hybrid (Mild/Plugin)",
+    "condition": "Brand New",
+    "minCC": 2001,
+    "maxCC": 2500,
+    "dutyRate": 155.88
+  },
+  {
+    "vehicleType": "Sedan",
+    "fuelType": "Petrol Hybrid (Mild/Plugin)",
+    "condition": "Brand New",
+    "minCC": 2501,
+    "maxCC": 3000,
+    "dutyRate": 218.60
+  },
+  {
+    "vehicleType": "Sedan",
+    "fuelType": "Petrol Hybrid (Mild/Plugin)",
+    "condition": "Brand New",
+    "minCC": 3001,
+    "maxCC": 4000,
+    "dutyRate": 301.00
+  },
+    {
+    "vehicleType": "Sedan",
+    "fuelType": "Petrol Hybrid (Mild/Plugin)",
+    "condition": "Brand New",
+    "minCC": 4001,
+    "maxCC": 0,
+    "dutyRate": 510.60
+  },
+  {
+    "vehicleType": "Sedan",
+    "fuelType": "Diesel Hybrid (Mild/Plugin)",
+    "condition": "Brand New",
+    "minCC": 0,
+    "maxCC": 1800,
+    "dutyRate": 93.16
+  },
+  {
+    "vehicleType": "Sedan",
+    "fuelType": "Diesel Hybrid (Mild/Plugin)",
+    "condition": "Brand New",
+    "minCC": 1801,
+    "maxCC": 2000,
+    "dutyRate": 132.36
+  },
+  {
+    "vehicleType": "Sedan",
+    "fuelType": "Diesel Hybrid (Mild/Plugin)",
+    "condition": "Brand New",
+    "minCC": 2001,
+    "maxCC": 2500,
+    "dutyRate": 155.88
+  },
+  {
+    "vehicleType": "Sedan",
+    "fuelType": "Diesel Hybrid (Mild/Plugin)",
+    "condition": "Brand New",
+    "minCC": 2501,
+    "maxCC": 3000,
+    "dutyRate": 218.60
+  },
+  {
+    "vehicleType": "Sedan",
+    "fuelType": "Diesel Hybrid (Mild/Plugin)",
+    "condition": "Brand New",
+    "minCC": 3001,
+    "maxCC": 4000,
+    "dutyRate": 301.00
+  },
+  {
+    "vehicleType": "Sedan",
+    "fuelType": "Diesel Hybrid (Mild/Plugin)",
+    "condition": "Brand New",
+    "minCC": 4001,
+    "maxCC": 0,
+    "dutyRate": 610.60
+  },
+  {
+    "vehicleType": "SUV",
+    "fuelType": "Petrol",
+    "condition": "Brand New",
+    "minCC": 0,
+    "maxCC": 1600,
+    "dutyRate": 132.36
+  },
+  {
+    "vehicleType": "SUV",
+    "fuelType": "Petrol",
+    "condition": "Brand New",
+    "minCC": 1601,
+    "maxCC": 2000,
+    "dutyRate": 218.60
+  },
+  {
+    "vehicleType": "SUV",
+    "fuelType": "Petrol",
+    "condition": "Brand New",
+    "minCC": 2001,
+    "maxCC": 3000,
+    "dutyRate": 453.80
+  },
+  {
+    "vehicleType": "SUV",
+    "fuelType": "Petrol",
+    "condition": "Brand New",
+    "minCC": 3001,
+    "maxCC": 4000,
+    "dutyRate": 845.80
+  },
+  {
+    "vehicleType": "SUV",
+    "fuelType": "Petrol",
+    "condition": "Brand New",
+    "minCC": 4001,
+    "maxCC": 0,
+    "dutyRate": 845.80
+  },
+  {
+    "vehicleType": "SUV",
+    "fuelType": "Diesel",
+    "condition": "Brand New",
+    "minCC": 0,
+    "maxCC": 1600,
+    "dutyRate": 132.36
+  },
+  {
+    "vehicleType": "SUV",
+    "fuelType": "Diesel",
+    "condition": "Brand New",
+    "minCC": 1601,
+    "maxCC": 2000,
+    "dutyRate": 218.60
+  },
+  {
+    "vehicleType": "SUV",
+    "fuelType": "Diesel",
+    "condition": "Brand New",
+    "minCC": 2001,
+    "maxCC": 3000,
+    "dutyRate": 453.0
+  },
+  {
+    "vehicleType": "SUV",
+    "fuelType": "Diesel",
+    "condition": "Brand New",
+    "minCC": 3001,
+    "maxCC": 4000,
+    "dutyRate": 845.80
+  },
+  {
+    "vehicleType": "SUV",
+    "fuelType": "Diesel",
+    "condition": "Brand New",
+    "minCC": 4001,
+    "maxCC": 0,
+    "dutyRate": 845.80
+  },
+  {
+    "vehicleType": "SUV",
+    "fuelType": "Petrol Hybrid (Mild/Plugin)",
+    "condition": "Brand New",
+    "minCC": 0,
+    "maxCC": 1800,
+    "dutyRate": 93.16
+  },
+  {
+    "vehicleType": "SUV",
+    "fuelType": "Petrol Hybrid (Mild/Plugin)",
+    "condition": "Brand New",
+    "minCC": 1801,
+    "maxCC": 2000,
+    "dutyRate": 132.36
+  },
+  {
+    "vehicleType": "SUV",
+    "fuelType": "Petrol Hybrid (Mild/Plugin)",
+    "condition": "Brand New",
+    "minCC": 2001,
+    "maxCC": 2500,
+    "dutyRate": 155.88
+  },
+  {
+    "vehicleType": "SUV",
+    "fuelType": "Petrol Hybrid (Mild/Plugin)",
+    "condition": "Brand New",
+    "minCC": 2501,
+    "maxCC": 3000,
+    "dutyRate": 218.60
+  },
+  {
+    "vehicleType": "SUV",
+    "fuelType": "Petrol Hybrid (Mild/Plugin)",
+    "condition": "Brand New",
+    "minCC": 3001,
+    "maxCC": 4000,
+    "dutyRate": 301.00
+  },
+    {
+    "vehicleType": "SUV",
+    "fuelType": "Petrol Hybrid (Mild/Plugin)",
+    "condition": "Brand New",
+    "minCC": 4001,
+    "maxCC": 0,
+    "dutyRate": 510.60
+  },
+  {
+    "vehicleType": "SUV",
+    "fuelType": "Diesel Hybrid (Mild/Plugin)",
+    "condition": "Brand New",
+    "minCC": 0,
+    "maxCC": 1800,
+    "dutyRate": 93.16
+  },
+  {
+    "vehicleType": "SUV",
+    "fuelType": "Diesel Hybrid (Mild/Plugin)",
+    "condition": "Brand New",
+    "minCC": 1801,
+    "maxCC": 2000,
+    "dutyRate": 132.36
+  },
+  {
+    "vehicleType": "SUV",
+    "fuelType": "Diesel Hybrid (Mild/Plugin)",
+    "condition": "Brand New",
+    "minCC": 2001,
+    "maxCC": 2500,
+    "dutyRate": 155.88
+  },
+  {
+    "vehicleType": "SUV",
+    "fuelType": "Diesel Hybrid (Mild/Plugin)",
+    "condition": "Brand New",
+    "minCC": 2501,
+    "maxCC": 3000,
+    "dutyRate": 218.60
+  },
+  {
+    "vehicleType": "SUV",
+    "fuelType": "Diesel Hybrid (Mild/Plugin)",
+    "condition": "Brand New",
+    "minCC": 3001,
+    "maxCC": 4000,
+    "dutyRate": 301.00
+  },
+  {
+    "vehicleType": "SUV",
+    "fuelType": "Diesel Hybrid (Mild/Plugin)",
+    "condition": "Brand New",
+    "minCC": 4001,
+    "maxCC": 0,
+    "dutyRate": 610.60
+  },
+  {
+    "vehicleType": "MPV",
+    "fuelType": "Petrol",
+    "condition": "Brand New",
+    "minCC": 0,
+    "maxCC": 1800,
+    "dutyRate": 93.16
+  },
+    {
+    "vehicleType": "MPV",
+    "fuelType": "Petrol",
+    "condition": "Brand New",
+    "minCC": 1801,
+    "maxCC": 2000,
+    "dutyRate": 132.36
+  },
+  {
+    "vehicleType": "MPV",
+    "fuelType": "Petrol",
+    "condition": "Brand New",
+    "minCC": 2001,
+    "maxCC": 3000,
+    "dutyRate": 453.80 
+  },
+  {
+    "vehicleType": "MPV",
+    "fuelType": "Petrol",
+    "condition": "Brand New",
+    "minCC": 3001,
+    "maxCC": 4000,
+    "dutyRate": 845.80
+  },
+  {
+    "vehicleType": "MPV",
+    "fuelType": "Petrol",
+    "condition": "Brand New",
+    "minCC": 4001,
+    "maxCC": 0,
+    "dutyRate": 845.80
+  },
+  {
+    "vehicleType": "MPV",
+    "fuelType": "Diesel",
+    "condition": "Brand New",
+    "minCC": 0,
+    "maxCC": 1800,
+    "dutyRate": 93.16
+  },
+  {
+    "vehicleType": "MPV",
+    "fuelType": "Diesel",
+    "condition": "Brand New",
+    "minCC": 1801,
+    "maxCC": 2000,
+    "dutyRate": 132.36
+  },
+  {
+    "vehicleType": "MPV",
+    "fuelType": "Petrol Hybrid (Mild/Plugin)",
+    "condition": "Brand New",
+    "minCC": 0,
+    "maxCC": 1800,
+    "dutyRate": 61.80
+  },
+  {
+    "vehicleType": "MPV",
+    "fuelType": "Petrol Hybrid (Mild/Plugin)",
+    "condition": "Brand New",
+    "minCC": 1801,
+    "maxCC": 2000,
+    "dutyRate": 108.84
+  },
+  {
+    "vehicleType": "MPV",
+    "fuelType": "Petrol Hybrid (Mild/Plugin)",
+    "condition": "Brand New",
+    "minCC": 2001,
+    "maxCC": 4000,
+    "dutyRate": 155.88
+  },
+  {
+    "vehicleType": "MPV",
+    "fuelType": "Petrol Hybrid (Mild/Plugin)",
+    "condition": "Brand New",
+    "minCC": 4001,
+    "maxCC": 0,
+    "dutyRate": 155.88
+  },
+  {
+    "vehicleType": "MPV",
+    "fuelType": "Diesel Hybrid (Mild/Plugin)",
+    "condition": "Brand New",
+    "minCC": 0,
+    "maxCC": 1800,
+    "dutyRate": 61.80
+  },
+  {
+    "vehicleType": "MPV",
+    "fuelType": "Diesel Hybrid (Mild/Plugin)",
+    "condition": "Brand New",
+    "minCC": 1801,
+    "maxCC": 2000,
+    "dutyRate": 108.84
+  },
+  {
+    "vehicleType": "MPV",
+    "fuelType": "Diesel Hybrid (Mild/Plugin)",
+    "condition": "Brand New",
+    "minCC": 2001,
+    "maxCC": 4000,
+    "dutyRate": 155.88
+  },
+  {
+    "vehicleType": "MPV",
+    "fuelType": "Diesel Hybrid (Mild/Plugin)",
+    "condition": "Brand New",
+    "minCC": 4001,
+    "maxCC": 0,
+    "dutyRate": 155.88
+  }
+]
+
+
